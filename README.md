@@ -1,1 +1,1 @@
-This is only for certificates showed in portfolio .
+This is only for certificates showed in portfolio 
